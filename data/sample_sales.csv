@@ -1,0 +1,51 @@
+order_id,date,region,product_category,product_name,quantity,unit_price,customer_name,sales_rep
+1001,2024-01-05,West,Electronics,Wireless Mouse,3,29.99,Acme Corp,Maria Lopez
+1002,2024-01-08,East,Office Supplies,Printer Paper,10,8.49,Bolt Industries,James Chen
+1003,01/12/2024,west,Electronics,USB Hub,2,19.99,Summit LLC,maria lopez
+1004,2024-01-15,North,Furniture,Standing Desk,1,449.00,Acme Corp,David Kim
+1005,2024-01-22,South,Electronics,Monitor 27in,2,319.99,Peak Ventures,Sarah Patel
+1006,2024-02-01,East,Office Supplies,Sticky Notes,25,3.99,Bolt Industries,James Chen
+1007,2024-02-03,West,Furniture,Ergonomic Chair,1,289.00,,Maria Lopez
+1008,2024-02-10,NORTH,Electronics,Keyboard,5,49.99,River Tech,David Kim
+1009,2024-02-14,South,Office Supplies,Binder Clips,15,2.49,Peak Ventures,Sarah Patel
+1010,2024-02-20,East,Furniture,Bookshelf,2,179.99,Cascade Inc,James Chen
+1011,2024-03-01,West,Electronics,Webcam HD,4,59.99,Summit LLC,Maria Lopez
+1012,2024-03-05,North,Office Supplies,Highlighters,20,1.99,River Tech,David Kim
+1013,2024-03-10,south,Furniture,Filing Cabinet,1,199.00,Acme Corp,Sarah Patel
+1014,2024-03-15,East,Electronics,Power Strip,8,14.99,Bolt Industries,James Chen
+1015,2024-03-18,West,Office Supplies,Envelopes,30,0.15,Summit LLC,Maria Lopez
+1016,2024-03-22,North,Furniture,Monitor Stand,3,89.99,Cascade Inc,David Kim
+1017,2024-04-01,South,Electronics,HDMI Cable,10,12.99,Peak Ventures,Sarah Patel
+1018,2024-04-05,east,Office Supplies,Paper Clips,50,1.29,,James Chen
+1019,2024-04-10,West,Furniture,Desk Lamp,4,34.99,Acme Corp,Maria Lopez
+1020,2024-04-15,North,Electronics,USB Drive 64GB,6,11.99,River Tech,David Kim
+1021,2024-04-20,South,Office Supplies,Notebooks,12,4.99,Peak Ventures,Sarah Patel
+1022,2024-05-02,East,Furniture,Whiteboard,2,129.99,Bolt Industries,James Chen
+1023,2024-05-05,West,Electronics,Mouse Pad XL,8,15.99,Summit LLC,Maria Lopez
+1024,2024-05-10,north,Office Supplies,Tape Dispenser,10,6.49,Cascade Inc,David Kim
+1025,2024-05-15,South,Electronics,Laptop Stand,3,44.99,Peak Ventures,Sarah Patel
+1026,2024-05-20,East,Office Supplies,Folders,20,0.79,,James Chen
+1027,2024-06-01,West,Furniture,Coat Rack,2,59.99,Acme Corp,Maria Lopez
+1028,2024-06-05,North,Electronics,Surge Protector,5,24.99,River Tech,David Kim
+1029,2024-06-10,South,Office Supplies,Rubber Bands,40,0.99,Peak Ventures,Sarah Patel
+1030,2024-06-15,EAST,Furniture,Side Table,1,149.99,Bolt Industries,James Chen
+1031,2024-06-20,West,Electronics,Bluetooth Speaker,3,39.99,Summit LLC,Maria Lopez
+1032,2024-07-01,North,Office Supplies,Correction Tape,15,3.49,Cascade Inc,David Kim
+1033,2024-07-05,South,Furniture,Desk Organizer,6,22.99,Peak Ventures,Sarah Patel
+1034,2024-07-10,East,Electronics,Ethernet Cable,10,7.99,Bolt Industries,James Chen
+1035,2024-07-15,West,Office Supplies,Stapler,4,12.99,Acme Corp,Maria Lopez
+1036,2024-07-22,North,Furniture,Office Chair,1,349.00,River Tech,David Kim
+1037,2024-08-01,south,Electronics,Webcam Ring Light,5,18.99,Peak Ventures,Sarah Patel
+1038,2024-08-05,East,Office Supplies,Scissors,8,5.99,Cascade Inc,James Chen
+1039,2024-08-10,West,Furniture,Cable Tray,3,29.99,Summit LLC,Maria Lopez
+1040,2024-08-15,North,Electronics,Flash Drive 128GB,4,18.99,River Tech,David Kim
+1041,2024-08-20,South,Office Supplies,Push Pins,30,1.49,Peak Ventures,Sarah Patel
+1042,2024-09-01,East,Furniture,Monitor Arm,2,79.99,Bolt Industries,James Chen
+1043,2024-09-05,West,Electronics,Wireless Charger,6,25.99,Acme Corp,Maria Lopez
+1044,2024-09-10,NORTH,Office Supplies,Dry Erase Markers,12,2.99,Cascade Inc,David Kim
+1045,2024-09-15,South,Furniture,Footrest,3,39.99,Peak Ventures,Sarah Patel
+1046,2024-09-15,South,Furniture,Footrest,3,39.99,Peak Ventures,Sarah Patel
+1047,2024-10-01,East,Electronics,USB-C Adapter,8,16.99,Bolt Industries,James Chen
+1048,2024-10-05,West,Office Supplies,Planner 2025,5,14.99,Summit LLC,Maria Lopez
+1049,2024-10-10,North,Furniture,Keyboard Tray,2,64.99,River Tech,David Kim
+1050,2024-10-15,South,Electronics,Portable SSD,1,89.99,Peak Ventures,Sarah Patel
